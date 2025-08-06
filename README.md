@@ -1,0 +1,2 @@
+# eduai
+ai for edu
